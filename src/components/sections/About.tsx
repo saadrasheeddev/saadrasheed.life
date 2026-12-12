@@ -8,21 +8,24 @@ const About = () => {
           <div className="space-y-6">
             <p className="text-xs uppercase tracking-[0.2em] text-primary-glow">About</p>
             <h2 className="text-3xl md:text-5xl font-bold leading-tight">
-              I build the systems<br />real estate teams use to win speed-to-lead.
+              Data Engineer by foundation.<br />AI Engineer by practice.
             </h2>
             <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
               <p>
-                I'm Saad, a specialist in AI calling agents for real estate.
-                I work with agents, brokers and agencies who are tired of losing
-                listing inquiries to whoever picks up the phone first.
+                I am Saad Rasheed, a Data/AI Engineer based in Karachi, Pakistan.
+                At Zaavia, I built a PostgreSQL star-schema warehouse, ETL pipelines,
+                and Airflow workflows processing 10M+ historical records with zero downtime.
+                I was promoted from Data Engineer to Machine Learning Engineer in Jul 2024.
               </p>
               <p>
-                Every system I build is tied to one thing: more booked property
-                viewings, less manual follow-up, and revenue that no longer
-                depends on an agent being awake at the right minute.
+                At Careflo, I work on HIPAA-compliant multi-tenant data systems,
+                Row-Level Security, Athena EMR integration, and automated Tableau reporting
+                using S3, AWS Lambda, and Tableau REST APIs. Through my Independent AI Practice,
+                I build client AI automation including Talent Insights for ambi. on Azure.
               </p>
               <p className="text-foreground font-medium pt-2">
-                I don't do flashy AI demos. I build systems that put real deals on your board.
+                BSc Computer Science (Honours), Goldsmiths, University of London.
+                Available immediately.
               </p>
             </div>
           </div>

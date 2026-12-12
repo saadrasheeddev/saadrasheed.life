@@ -3,9 +3,9 @@ import { ArrowRight, Sparkles, Check } from "lucide-react";
 import saadHeadshot from "@/assets/saad-hero.png";
 
 const heroBullets = [
-  "Calls every new lead in under 60 seconds",
-  "Qualifies buyers, sellers and renters automatically",
-  "Books property viewings straight into your calendar",
+  "PostgreSQL warehouses and ETL pipelines at production scale",
+  "LLM agents for lead qualification, booking, and CRM logging",
+  "Cloud data systems on AWS and Azure",
 ];
 
 const Hero = () => {
@@ -20,18 +20,17 @@ const Hero = () => {
           <div className="space-y-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-border/80 bg-card/60 backdrop-blur px-4 py-1.5 text-xs font-medium text-muted-foreground">
               <Sparkles className="h-3.5 w-3.5 text-primary-glow" />
-              AI Calling Agents · Built for Real Estate Agents & Agencies
+              Full Stack AI Engineer · Karachi, Pakistan
             </div>
 
             <h1 className="text-[2rem] leading-[1.1] sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold sm:leading-[1.05]">
-              Real Estate AI That Calls Your Leads in 60 Seconds and{" "}
-              <span className="gradient-text">Books Viewings Automatically</span>
+              I build production data platforms and{" "}
+              <span className="gradient-text">LLM automation systems</span>
             </h1>
 
             <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed">
-              I build AI calling agents for real estate agents and brokerages, ensuring every
-              listing inquiry gets called, qualified and booked into a property viewing
-              before your competitor even sees it.
+              Data Engineer and AI Engineer with 3+ years building ETL pipelines,
+              cloud data systems, and AI agents that ship to production.
             </p>
 
             <ul className="space-y-2.5 max-w-xl">
@@ -47,25 +46,25 @@ const Hero = () => {
 
             <div className="flex flex-col sm:flex-row gap-3 pt-2">
               <Button variant="hero" size="xl" className="w-full sm:w-auto whitespace-normal h-auto min-h-14 py-3 px-5 sm:px-9 text-sm sm:text-base text-center leading-tight" asChild>
-                <a href="/demo">
-                  Get a Live AI Demo Call
+                <a href="mailto:saadrasheeddev@gmail.com">
+                  Email Me
                   <ArrowRight className="ml-1 h-4 w-4 shrink-0" />
                 </a>
               </Button>
               <Button variant="heroOutline" size="xl" className="w-full sm:w-auto whitespace-normal h-auto min-h-14 py-3 px-5 sm:px-9 text-sm sm:text-base text-center leading-tight" asChild>
-                <a href="https://cal.com/saadrasheed/free-strategy-call" target="_blank" rel="noopener noreferrer">
-                  Book a Free Strategy Call
+                <a href="/projects">
+                  View Projects
                   <ArrowRight className="ml-1 h-4 w-4 shrink-0" />
                 </a>
               </Button>
             </div>
 
             <p className="text-xs text-muted-foreground">
-              Takes 30 seconds to book · No commitment
+              Available immediately · Open to remote roles and relocation with visa sponsorship
             </p>
 
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-2 text-sm text-muted-foreground">
-              <div>Listing inquiries called in &lt; 60 seconds, 24/7</div>
+              <div>500K+ daily records · 99.9% ETL integrity · 10M+ records processed</div>
             </div>
           </div>
 
@@ -74,7 +73,7 @@ const Hero = () => {
             <div className="relative rounded-3xl overflow-hidden border border-border/80 bg-card">
               <img
                 src={saadHeadshot.src || saadHeadshot}
-                alt="Saad Rasheed, AI Calling Agents Specialist for Real Estate"
+                alt="Saad Rasheed, Full Stack AI Engineer"
                 width={1024}
                 height={1024}
                 fetchPriority="high"
@@ -85,10 +84,10 @@ const Hero = () => {
               <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between">
                 <div>
                   <div className="font-semibold text-white">Saad Rasheed</div>
-                  <div className="text-xs text-muted-foreground">AI for Real Estate Agents & Agencies</div>
+                  <div className="text-xs text-muted-foreground">Data Engineer · AI Engineer</div>
                 </div>
                 <div className="rounded-lg bg-card/80 backdrop-blur border border-border px-3 py-1.5 text-xs">
-                  20+ automations deployed
+                  Available immediately
                 </div>
               </div>
             </div>

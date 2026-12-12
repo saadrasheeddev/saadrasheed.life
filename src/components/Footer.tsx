@@ -30,7 +30,7 @@ const Footer = () => {
               <Linkedin className="h-4 w-4" />
             </a>
             <a
-              href="mailto:hello@saadrasheed.life"
+              href="mailto:saadrasheeddev@gmail.com"
               aria-label="Email"
               className="h-10 w-10 rounded-lg bg-secondary border border-border flex items-center justify-center hover:border-primary-glow transition-colors"
             >
@@ -40,7 +40,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-10 pt-6 border-t border-border/60 text-center text-xs text-muted-foreground">
-          © {new Date().getFullYear()} Saad Rasheed. AI Automations done right.
+          © {new Date().getFullYear()} Saad Rasheed. Full Stack AI Engineer.
         </div>
       </div>
     </footer>

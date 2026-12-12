@@ -11,25 +11,25 @@ const FinalCTA = () => {
 
           <div className="relative max-w-2xl mx-auto space-y-5 sm:space-y-6">
             <h2 className="text-[1.75rem] leading-tight sm:text-4xl md:text-5xl lg:text-6xl font-extrabold">
-              Never Miss Another Listing Inquiry.<br className="hidden sm:block" />{" "}
-              <span className="gradient-text">Book More Viewings on Autopilot.</span>
+              Looking for a Data or AI Engineer?<br className="hidden sm:block" />{" "}
+              <span className="gradient-text">Let&apos;s talk.</span>
             </h2>
 
             <p className="text-base sm:text-lg text-muted-foreground max-w-xl mx-auto leading-relaxed">
-              Let AI call, qualify and book your real estate leads while you focus on closing.
-              30-minute strategy call. Walk away with a clear plan — even if we don't work together.
+              I am available immediately and open to Pakistan roles, remote roles hiring in Pakistan or worldwide,
+              and relocation where the employer sponsors a visa.
             </p>
 
             <div className="pt-2 sm:pt-4">
               <Button variant="hero" size="xl" className="w-full sm:w-auto whitespace-normal h-auto min-h-14 py-3 px-5 sm:px-9 text-sm sm:text-base text-center leading-tight" asChild>
-                <a href="https://cal.com/saadrasheed/free-strategy-call" target="_blank" rel="noopener noreferrer">
-                  <span className="sm:hidden">Book Your Free Call Now</span>
-                  <span className="hidden sm:inline">Book Your Free Strategy Call Now</span>
+                <a href="mailto:saadrasheeddev@gmail.com">
+                  <span className="sm:hidden">Email Me</span>
+                  <span className="hidden sm:inline">Email saadrasheeddev@gmail.com</span>
                   <ArrowRight className="ml-1 h-4 w-4 shrink-0" />
                 </a>
               </Button>
               <p className="text-xs text-muted-foreground mt-4">
-                Takes 30 seconds to book · No commitment · No pitch deck
+                Karachi, Pakistan · +92-300-2468679 · LinkedIn and GitHub: saadrasheeddev
               </p>
             </div>
           </div>

@@ -1,10 +1,10 @@
 import { Zap, Clock, Database, ShieldCheck } from "lucide-react";
 
 const stats = [
-  { icon: Zap, value: "< 60 sec", label: "Lead response time" },
-  { icon: Clock, value: "24/7", label: "Active lead capture" },
-  { icon: Database, value: "Sync", label: "Direct CRM integration" },
-  { icon: ShieldCheck, value: "Instant", label: "After-hours capture" },
+  { icon: Database, value: "500K+", label: "Daily records in ETL pipelines" },
+  { icon: ShieldCheck, value: "99.9%", label: "Data integrity" },
+  { icon: Zap, value: "10M+", label: "Historical records processed" },
+  { icon: Clock, value: "20+", label: "Users on KPI dashboards" },
 ];
 
 const Stats = () => {
@@ -12,9 +12,9 @@ const Stats = () => {
     <section className="py-20 md:py-28 fade-in-up">
       <div className="container">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <p className="text-xs uppercase tracking-[0.2em] text-primary-glow mb-3">ROI for Agents</p>
+          <p className="text-xs uppercase tracking-[0.2em] text-primary-glow mb-3">Production Proof</p>
           <h2 className="text-3xl md:text-5xl font-bold">
-            One extra deal a month <span className="gradient-text">pays for the system many times over.</span>
+            Systems built for scale, <span className="gradient-text">reliability, and real users.</span>
           </h2>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
