@@ -34,7 +34,7 @@ const projectSchema = {
     {
       "@type": "TechArticle",
       "@id": `https://saadrasheed.life/projects/${project.id}#article`,
-      "headline": `${project.data.title} — AI Automation & Calling Case Study`,
+      "headline": `${project.data.title} - Data and AI Systems Case Study`,
       "description": project.data.description,
       "url": `https://saadrasheed.life/projects/${project.id}`,
       "author": {
@@ -45,7 +45,7 @@ const projectSchema = {
       "about": [
         { "@type": "Thing", "name": project.data.category },
         ...project.data.tags.map((tag: string) => ({ "@type": "Thing", "name": tag })),
-        { "@type": "Thing", "name": "Real Estate AI Calling Agents & Speed-to-Lead Automation" }
+        { "@type": "Thing", "name": "Data Platforms, AI Systems, and Automation" }
       ]
     },
     {
@@ -53,7 +53,7 @@ const projectSchema = {
       "@id": `https://saadrasheed.life/projects/${project.id}#software`,
       "name": project.data.title,
       "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web, Telephony, Cloud Workflows",
+      "operatingSystem": "Web, Cloud, Data Workflows",
       "description": project.data.description,
       "url": `https://saadrasheed.life/projects/${project.id}`,
       "author": {
@@ -67,7 +67,7 @@ const projectSchema = {
 ---
 
 <Layout 
-  title={`${project.data.title} | AI Calling & Automation Case Study — Saad Rasheed`}
+  title={`${project.data.title} | Data and AI Systems Case Study - Saad Rasheed`}
   description={project.data.description}
   canonical={`https://saadrasheed.life/projects/${project.id}`}
   schema={projectSchema}

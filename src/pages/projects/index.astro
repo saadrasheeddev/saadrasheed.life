@@ -12,9 +12,9 @@ const sortedProjects = allProjects.sort((a, b) => a.data.order - b.data.order);
 const projectsSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "Projects: AI Automations & Calling Agents",
+  "name": "Projects: Data Platforms, AI Systems, and Automation",
   "url": "https://saadrasheed.life/projects",
-  "description": "Portfolio of AI calling agents and automation systems built by Saad Rasheed.",
+  "description": "Portfolio of production data platforms, AI systems, and automation built by Saad Rasheed.",
   "hasPart": sortedProjects.map((p) => ({
     "@type": "CreativeWork",
     "name": p.data.title,
@@ -25,8 +25,8 @@ const projectsSchema = {
 ---
 
 <Layout 
-  title="Projects: AI Automations & Calling Agents | Saad Rasheed"
-  description="Real AI automation projects: voice agents, lead recovery, contract review, BI chatbots, content engines and more. See the stack and the outcome."
+  title="Projects: Data Platforms, AI Systems, and Automation | Saad Rasheed"
+  description="Shipped data and AI work: production pipelines, LLM automation, reporting systems, BI chatbots, and workflow automation. See the stack and the outcome."
   canonical="https://saadrasheed.life/projects"
   schema={projectsSchema}
 >
@@ -42,7 +42,7 @@ const projectsSchema = {
           Work I've <span class="gradient-text">Shipped</span>
         </h1>
         <p class="text-lg text-muted-foreground">
-          Real AI systems running in production. Real businesses. Zero fluff.
+          Production data platforms, AI systems, and automation shipped for real teams.
         </p>
       </div>
 
@@ -104,21 +104,19 @@ const projectsSchema = {
           <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] radial-glow animate-pulse-glow" />
           <div class="relative space-y-6">
             <h2 class="text-3xl md:text-5xl font-extrabold leading-tight">
-              Want a system like these?
+              Looking for a Data or AI Engineer?
             </h2>
             <p class="text-lg text-muted-foreground max-w-xl mx-auto">
-              Let's map your AI workflow in a free 30-minute call.
+              I am available immediately and open to Pakistan roles, remote roles hiring in Pakistan or worldwide, and relocation with employer visa sponsorship.
             </p>
             <a 
-              href="https://cal.com/saadrasheed/free-strategy-call" 
-              target="_blank" 
-              rel="noopener noreferrer"
+              href="mailto:saadrasheeddev@gmail.com" 
               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 whitespace-normal h-auto min-h-14 py-3.5 px-5 sm:px-9 rounded-xl text-sm sm:text-base font-semibold text-center leading-tight gradient-primary text-white shadow-[0_10px_40px_-10px_hsl(270_80%_50%/0.65)] hover:shadow-[0_15px_50px_-10px_hsl(270_85%_55%/0.75)] hover:-translate-y-0.5 transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
-              Book a Free Strategy Call
+              Email saadrasheeddev@gmail.com
               <ArrowRight class="ml-1 h-4 w-4 shrink-0" />
             </a>
-            <p class="text-xs text-muted-foreground">Takes 30 seconds to book · No commitment</p>
+            <p class="text-xs text-muted-foreground">Karachi, Pakistan · +92-300-2468679</p>
           </div>
         </div>
       </div>
