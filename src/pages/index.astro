@@ -1,144 +1,116 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Navbar from '../components/Navbar';
-import Footer from '../components/Footer';
-import ChatWidget from '../components/ChatWidget';
-import Hero from '../components/sections/Hero';
-import IntroVideo from '../components/sections/IntroVideo';
-import RealEstateBanner from '../components/sections/RealEstateBanner';
-import Stats from '../components/sections/Stats';
-import Problems from '../components/sections/Problems';
-import WhatYouGet from '../components/sections/WhatYouGet';
-import About from '../components/sections/About';
-import Packages from '../components/sections/Packages';
-import HowItWorks from '../components/sections/HowItWorks';
-import FAQ from '../components/sections/FAQ';
-import LeadMagnet from '../components/sections/LeadMagnet';
-import FinalCTA from '../components/sections/FinalCTA';
-import RecentWork from '../components/sections/RecentWork';
+
+const title = 'Saad Rasheed - Full Stack AI Engineer';
+const description = 'Data Engineer and AI Engineer building production LLM agents, data pipelines, and cloud data platforms.';
 const schema = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://saadrasheed.life/#person",
-      "name": "Saad Rasheed",
-      "url": "https://saadrasheed.life/",
-      "jobTitle": "AI Calling Agents Specialist for Real Estate",
-      "sameAs": ["https://www.linkedin.com/in/saadrasheeddev/"]
-    },
-    {
-      "@type": "Service",
-      "@id": "https://saadrasheed.life/#service",
-      "serviceType": "AI Calling Agents for Real Estate",
-      "provider": { "@id": "https://saadrasheed.life/#person" },
-      "areaServed": "Worldwide",
-      "description": "Done-for-you AI calling agents for real estate agents and brokerages that call every inbound lead within 60 seconds, qualify buyers and renters, and book property viewings automatically.",
-      "url": "https://saadrasheed.life/",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Real Estate Lead Response Audit",
-          "price": "99",
-          "priceCurrency": "USD",
-          "description": "A full audit of how inbound leads are handled today, with a 30-day action plan to recover lost deals."
-        },
-        {
-          "@type": "Offer",
-          "name": "AI Appointment Booking System for Agents",
-          "price": "499",
-          "priceCurrency": "USD",
-          "description": "An AI calling agent and viewing-booking engine built and deployed end-to-end, with CRM sync and full handover."
-        },
-        {
-          "@type": "Offer",
-          "name": "Full Automation for Real Estate Agencies",
-          "price": "1499",
-          "priceCurrency": "USD",
-          "description": "Multi-agent AI calling, lead routing, and ongoing optimization for brokerages and teams, billed monthly."
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://saadrasheed.life/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Will the AI sound robotic to my buyers and sellers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The voice agents I deploy use the latest natural-voice models (Vapi, Retell, Bland) and are trained specifically on real estate scripts. Most prospects don't realize they're speaking with AI — and the ones who do are simply impressed you respond instantly."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can it actually answer property questions?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The AI is trained on your listings, neighborhoods, pricing, financing options and showing availability. It handles the common 80% — square footage, bedrooms, school district, viewing times — and books a human follow-up for anything complex."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will it integrate with my CRM?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. I integrate with the CRMs real estate teams actually use — Follow Up Boss, kvCORE, BoomTown, LionDesk, HubSpot, Pipedrive, GoHighLevel, Salesforce, or even Google Sheets. Every qualified lead and viewing flows in automatically."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What lead sources does it work with?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Anywhere a lead can come from: Zillow, Realtor.com, Rightmove, Bayut, Property Finder, your website forms, Facebook & Instagram ads, Google Local Service Ads, and portal email parsers. If it can hit a webhook, the AI can call it."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How fast can this be set up?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The AI Appointment Booking System ships in 7 days. Audits are delivered within 72 hours. Agency rollouts with multiple agents typically launch in 2–3 weeks."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What if I'm a solo agent — is this overkill?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Solo agents see the biggest impact, because you can't physically answer every lead in 60 seconds. The AI is essentially your 24/7 ISA at a fraction of the cost of hiring one."
-          }
-        }
-      ]
-    }
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Saad Rasheed',
+  url: 'https://saadrasheed.life/',
+  jobTitle: 'Full Stack AI Engineer',
+  email: 'saadrasheeddev@gmail.com',
+  address: { '@type': 'PostalAddress', addressLocality: 'Karachi', addressCountry: 'PK' },
+  sameAs: [
+    'https://www.linkedin.com/in/saadrasheeddev/',
+    'https://github.com/saadrasheeddev'
   ]
 };
+
+const work = [
+  {
+    title: 'HIPAA-compliant multi-tenant data platform',
+    org: 'Careflo',
+    stack: 'PostgreSQL, Row-Level Security, Athena EMR, AWS',
+    outcome: 'Tenant-isolated medical coding data platform with EMR integration as a core workflow.'
+  },
+  {
+    title: 'Automated Annual Wellness Visit reporting',
+    org: 'Careflo',
+    stack: 'S3, AWS Lambda, Tableau REST APIs',
+    outcome: 'Event-driven report refresh and patient-level distribution, eliminating hours of manual handoffs.'
+  },
+  {
+    title: 'PostgreSQL warehouse and ETL pipelines',
+    org: 'Zaavia',
+    stack: 'PostgreSQL, MongoDB, Apache Airflow, Python, SQL',
+    outcome: 'MongoDB-to-PostgreSQL ETL handling 500K+ daily records at 99.9% integrity; Airflow pipelines processing 10M+ historical records with zero downtime.'
+  },
+  {
+    title: 'Blood-banking management system',
+    org: 'Zaavia',
+    stack: 'Data systems, KPI dashboards, operations reporting',
+    outcome: 'Widely deployed across Pakistan and the Middle East; dashboards for 20+ users, wastage down 18%, multi-transport costs down 30%.'
+  },
+  {
+    title: 'LLM lead qualification and booking agent',
+    org: 'Independent AI Practice',
+    stack: 'Python, LLMs, automation, CRM logging',
+    outcome: 'Qualifies website visitors, captures intent and contact details, logs outcomes, and books meetings automatically.'
+  },
+  {
+    title: 'Talent Insights for ambi.',
+    org: 'Independent AI Practice',
+    stack: 'Microsoft AI Foundry, Azure data warehouse, Azure Blob Storage',
+    outcome: 'Internal AI tool still in use, with reference letter available.'
+  }
+];
 ---
 
-<Layout 
-  title="AI Calling Agents for Real Estate | Saad Rasheed"
-  description="Automate your real estate lead qualification with AI calling agents. Engage, qualify, and book viewings with every lead in under 60 seconds."
-  canonical="https://saadrasheed.life/"
-  schema={schema}
->
-  <Navbar client:load currentPath={Astro.url.pathname} />
-  <main>
-    <Hero client:load />
-    <RealEstateBanner client:visible />
-    <IntroVideo client:visible />
-    <Problems client:visible />
-    <WhatYouGet client:visible />
-    <HowItWorks client:visible />
-    <Stats client:visible />
-    <RecentWork client:visible />
-    <About client:visible />
-    <Packages client:visible />
-    <FAQ client:visible />
-    <LeadMagnet client:visible />
-    <FinalCTA client:visible />
+<Layout title={title} description={description} canonical="https://saadrasheed.life/" schema={schema}>
+  <main style="max-width:1080px;margin:0 auto;padding:56px 24px 72px;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#0f172a;line-height:1.6;">
+    <section style="padding:32px 0 40px;border-bottom:1px solid #e2e8f0;">
+      <p style="margin:0 0 12px;color:#187a3d;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;">Karachi, Pakistan · Available immediately</p>
+      <h1 style="margin:0;font-size:clamp(40px,7vw,72px);line-height:1.02;letter-spacing:-.04em;">Saad Rasheed</h1>
+      <h2 style="margin:14px 0 0;font-size:clamp(24px,4vw,38px);line-height:1.15;font-weight:700;">Full Stack AI Engineer</h2>
+      <p style="max-width:760px;margin:18px 0 0;font-size:19px;color:#334155;">Data Engineer and AI Engineer building production LLM agents, data pipelines, and cloud data platforms.</p>
+      <p style="max-width:760px;margin:14px 0 0;color:#475569;">3+ years building data systems and production AI. Data Engineer at Zaavia, promoted to Machine Learning Engineer, now Full Stack AI Engineer at Careflo, plus freelance AI automation work. Open to Pakistan roles, remote roles hiring in Pakistan or worldwide, and relocation where the employer sponsors a visa.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;">
+        <a href="mailto:saadrasheeddev@gmail.com" style="background:#187a3d;color:white;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;">Email me</a>
+        <a href="#work" style="border:1px solid #cbd5e1;color:#0f172a;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;">View selected work</a>
+        <a href="https://github.com/saadrasheeddev" style="border:1px solid #cbd5e1;color:#0f172a;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;">GitHub</a>
+        <a href="https://www.linkedin.com/in/saadrasheeddev/" style="border:1px solid #cbd5e1;color:#0f172a;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="work" style="padding:40px 0;border-bottom:1px solid #e2e8f0;">
+      <h2 style="margin:0 0 20px;font-size:30px;">Selected work</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;">
+        {work.map((item) => (
+          <article style="border:1px solid #e2e8f0;border-radius:18px;padding:20px;background:white;">
+            <p style="margin:0 0 8px;color:#187a3d;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.06em;">{item.org}</p>
+            <h3 style="margin:0 0 10px;font-size:20px;line-height:1.25;">{item.title}</h3>
+            <p style="margin:0 0 12px;color:#334155;">{item.outcome}</p>
+            <p style="margin:0;color:#64748b;font-size:14px;">{item.stack}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section style="padding:40px 0;border-bottom:1px solid #e2e8f0;">
+      <h2 style="margin:0 0 16px;font-size:30px;">Experience</h2>
+      <ul style="margin:0;padding-left:20px;color:#334155;">
+        <li><strong>Careflo</strong>, remote US contract. Full Stack AI Engineer, Dec 2025 to present.</li>
+        <li><strong>Zaavia</strong>, Karachi. Data Engineer, Sep 2023 to Nov 2025, promoted to Machine Learning Engineer Jul 2024.</li>
+        <li><strong>Independent AI Practice</strong>, Karachi remote. Freelance AI and Automation Engineer, Oct 2025 to present.</li>
+      </ul>
+    </section>
+
+    <section style="padding:40px 0;border-bottom:1px solid #e2e8f0;">
+      <h2 style="margin:0 0 16px;font-size:30px;">Skills</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;color:#334155;">
+        <p><strong>Data:</strong> Python, SQL, PostgreSQL, MongoDB, Apache Airflow, ETL, data modelling, data quality.</p>
+        <p><strong>Cloud:</strong> AWS Glue, S3, Lambda, Redshift, Azure AI Foundry, Azure data warehouse, Azure Blob Storage.</p>
+        <p><strong>AI:</strong> LLMs, AI agents, FastAPI, React, REST APIs, workflow automation, CRM logging.</p>
+        <p><strong>Tools:</strong> Docker, Linux, GitHub, Tableau REST APIs, Claude Code, Cursor.</p>
+      </div>
+    </section>
+
+    <section style="padding:40px 0;">
+      <h2 style="margin:0 0 16px;font-size:30px;">Education and credentials</h2>
+      <p style="color:#334155;">BSc Computer Science (Honours), Goldsmiths, University of London, Sep 2021 to Mar 2026, Second Class Honours (Upper Division).</p>
+      <p style="color:#334155;">IBM AI Engineering, IBM Data Science, DeepLearning.AI Linear Algebra for Machine Learning, WorldQuant Applied Data Science Lab. Kaggle Notebooks Expert, rank 3258 out of 325,043.</p>
+      <p style="margin-top:24px;color:#334155;">Contact: <a href="mailto:saadrasheeddev@gmail.com">saadrasheeddev@gmail.com</a> · +92-300-2468679 · Karachi, Pakistan</p>
+    </section>
   </main>
-  <Footer client:visible />
-  <ChatWidget client:load />
 </Layout>
